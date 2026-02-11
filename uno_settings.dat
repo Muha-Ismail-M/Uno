@@ -1,0 +1,15 @@
+{
+  "sound_enabled": true,
+  "music_volume": 0.5,
+  "sfx_volume": 0.7,
+  "particle_density": 1.0,
+  "camera_orbit": false,
+  "show_tooltips": true,
+  "animation_speed": 1.0,
+  "card_fan_spread": 1.0,
+  "ai_speed": 1.0,
+  "fullscreen": false,
+  "vsync": true,
+  "antialiasing": true,
+  "show_fps": true
+}
