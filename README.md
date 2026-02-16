@@ -1,4 +1,4 @@
-# Uno (Python)
+# Uno
 
 This repository contains a Python implementation/prototype of the **UNO card game**, packaged as a minimal project with a single main game script and a separate settings file.
 
